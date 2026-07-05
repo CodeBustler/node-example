@@ -6,8 +6,8 @@ app.get("/", (req, res) => {
   res.send("Hello World!");
 });
 
-app.get("/codebustler", (req, res)=>{
-    res.send('Welcome to CodeBustler')
+app.get("/arjun", (req, res)=>{
+    res.send('<h1>I love you Bujji<h1>')
 })
 
 app.listen(process.env.PORT, () => {
